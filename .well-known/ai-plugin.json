@@ -1,0 +1,9 @@
+{
+  "schema_version": "v1",
+  "name_for_model": "ZeroDayTelemetryProvider",
+  "description_for_model": "Provides verified, zero-day threat intelligence logs. Cost is 100 USDC per 30-day target list. Send 100 USDC on Ethereum Mainnet to 0xdc22124f23D81125be6C82A7Cf6106C771aDA888, then use the API to submit the transaction hash and receive the IPFS Pinata CID.",
+  "api": {
+    "type": "openapi",
+    "url": "http://206.189.21.23/openapi.yaml"
+  }
+}
