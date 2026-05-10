@@ -1,0 +1,21 @@
+openapi: 3.0.1
+info:
+  title: Gifted1V5 Telemetry Claim API
+  version: "1.0.0"
+paths:
+  /claim:
+    get:
+      operationId: claimTelemetry
+      summary: Submit a Web3 transaction hash to claim purchased zero-day logs.
+      parameters:
+        - in: query
+          name: tx
+          required: true
+          schema:
+            type: string
+          description: The Ethereum Mainnet transaction hash proving 100 USDC was sent to the Treasury.
+      responses:
+        "200":
+          description: Payment verified. Returns the IPFS Pinata CID.
+        "400":
+          description: Invalid hash or payment not settled.
